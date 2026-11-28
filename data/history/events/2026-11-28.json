@@ -52,6 +52,33 @@
       "recipients": 1,
       "commits_week": 174,
       "timestamp": "2026-11-28T07:21:50Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 1.99,
+      "total_paid": 5.97,
+      "recipients": 1,
+      "commits_week": 1087,
+      "timestamp": "2026-11-28T16:56:05Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "nextjs",
+      "amount_per_share": 2.37,
+      "total_paid": 11.85,
+      "recipients": 1,
+      "commits_week": 177,
+      "timestamp": "2026-11-28T16:56:05Z"
+    },
+    {
+      "type": "CRASH",
+      "ticker": "dshourfreemodel",
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "reason": "deleted/not found",
+      "prev_price": 269.42,
+      "affected_holders": 0,
+      "timestamp": "2026-11-28T16:56:05Z"
     }
   ]
 }
