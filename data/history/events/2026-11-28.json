@@ -79,6 +79,24 @@
       "prev_price": 269.42,
       "affected_holders": 0,
       "timestamp": "2026-11-28T16:56:05Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 2.87,
+      "total_paid": 8.61,
+      "recipients": 1,
+      "commits_week": 1102,
+      "timestamp": "2026-11-28T23:41:04Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "nextjs",
+      "amount_per_share": 2.36,
+      "total_paid": 11.8,
+      "recipients": 1,
+      "commits_week": 178,
+      "timestamp": "2026-11-28T23:41:04Z"
     }
   ]
 }
