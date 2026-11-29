@@ -10,7 +10,7 @@ Every repo is a ticker. Every issue is a trade. GitHub-native execution with opt
 
 🪙 **Governing Token:** `OKK` (`CFB81yp47VXeypR9VPqVdPPPtfVVTc47P4H5TzfWpump`)
 
-🟢 **Market OPEN** | Total Cap: $11.29M | 88 Stocks | 2 Traders | Last Update: 2026-11-29 06:21 UTC
+🟢 **Market OPEN** | Total Cap: $11.29M | 88 Stocks | 2 Traders | Last Update: 2026-11-29 06:41 UTC
 
 📈 **Top Gainer**: MIMOCODE +18.07% ($174.75) | 📉 **Top Loser**: FASTJEVCOMPACTION -16.06% ($141.86)
 
@@ -155,7 +155,7 @@ Pick a stock and open a trade in one click:
 
 | Rank | Trader | Portfolio Value | P&L | Trades | Achievements |
 |------|--------|-----------------|-----|--------|--------------|
-| 🥇 | @SolanaLeeky | $35,449.31 | +$25,449.31 (+254.5%) | 12 | 🎯 📄 🔔 🐦 💎 |
+| 🥇 | @SolanaLeeky | $35,461.01 | +$25,461.01 (+254.6%) | 12 | 🎯 📄 🔔 🐦 💎 |
 | 🥈 | @neurobytex | $9,136.33 | -$863.67 (-8.6%) | 1 | 🎯 💎 🦊 |
 
 ---
