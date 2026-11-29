@@ -1,16 +1,6 @@
 {
   "runs": [
     {
-      "engine": "price",
-      "timestamp": "2026-11-22T14:21:26Z",
-      "duration_s": 323.35,
-      "details": {
-        "stocks_updated": 87,
-        "traders_recalculated": 2,
-        "api_failures": 87
-      }
-    },
-    {
       "engine": "self_heal",
       "timestamp": "2026-11-22T17:41:47Z",
       "duration_s": 0.0,
@@ -1528,6 +1518,16 @@
             "attempt": 1
           }
         ]
+      }
+    },
+    {
+      "engine": "price",
+      "timestamp": "2026-11-29T06:21:47Z",
+      "duration_s": 364.87,
+      "details": {
+        "stocks_updated": 92,
+        "traders_recalculated": 2,
+        "api_failures": 92
       }
     }
   ]
