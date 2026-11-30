@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 2.44,
+      "total_paid": 7.32,
+      "recipients": 1,
+      "commits_week": 124,
+      "timestamp": "2026-11-30T00:03:40Z"
+    },
+    {
+      "type": "IPO",
+      "ticker": "agent_skills",
+      "full_name": "janestreet/agent_skills",
+      "initial_price": 163.98,
+      "stars_at_ipo": 12287,
+      "timestamp": "2026-11-30T00:03:40Z"
+    },
+    {
+      "type": "IPO",
+      "ticker": "rustanything",
+      "full_name": "erkamyaman/rust-anything",
+      "initial_price": 187.28,
+      "stars_at_ipo": 11555,
+      "timestamp": "2026-11-30T00:03:40Z"
+    }
+  ]
+}
