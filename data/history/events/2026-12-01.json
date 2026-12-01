@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "events": [
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 2.18,
+      "total_paid": 6.54,
+      "recipients": 1,
+      "commits_week": 357,
+      "timestamp": "2026-12-01T10:46:04Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "nextjs",
+      "amount_per_share": 1.85,
+      "total_paid": 9.25,
+      "recipients": 1,
+      "commits_week": 68,
+      "timestamp": "2026-12-01T10:46:04Z"
+    }
+  ]
+}
