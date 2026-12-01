@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "engine": "self_heal",
-      "timestamp": "2026-11-25T02:17:53Z",
-      "duration_s": 0.0,
-      "details": {
-        "errors_before": 0,
-        "errors_after": 0,
-        "market_repaired": true,
-        "traders_repaired": 0,
-        "strict": true
-      }
-    },
-    {
       "engine": "agentr_orchestrator",
       "timestamp": "2026-11-25T02:17:53Z",
       "duration_s": 737.93,
@@ -1555,6 +1543,19 @@
             "attempt": 1
           }
         ]
+      }
+    },
+    {
+      "engine": "events",
+      "timestamp": "2026-12-01T15:18:10Z",
+      "duration_s": 73.18,
+      "details": {
+        "total_events": 2,
+        "dividends": 2,
+        "ipos": 0,
+        "margin_calls": 0,
+        "achievements": 0,
+        "history_rotated": 0
       }
     }
   ]

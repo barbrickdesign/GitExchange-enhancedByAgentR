@@ -10,7 +10,7 @@ Every repo is a ticker. Every issue is a trade. GitHub-native execution with opt
 
 🪙 **Governing Token:** `OKK` (`CFB81yp47VXeypR9VPqVdPPPtfVVTc47P4H5TzfWpump`)
 
-🟢 **Market OPEN** | Total Cap: $10.81M | 90 Stocks | 2 Traders | Last Update: 2026-12-01 10:46 UTC
+🟢 **Market OPEN** | Total Cap: $10.81M | 90 Stocks | 2 Traders | Last Update: 2026-12-01 15:18 UTC
 
 📈 **Top Gainer**: MAGPIE +6.65% ($287.71) | 📉 **Top Loser**: MIMOCODE -49.00% ($92.85)
 
@@ -157,7 +157,7 @@ Pick a stock and open a trade in one click:
 
 | Rank | Trader | Portfolio Value | P&L | Trades | Achievements |
 |------|--------|-----------------|-----|--------|--------------|
-| 🥇 | @SolanaLeeky | $35,075.84 | +$25,075.84 (+250.8%) | 12 | 🎯 📄 🔔 🐦 💎 |
+| 🥇 | @SolanaLeeky | $35,091.63 | +$25,091.63 (+250.9%) | 12 | 🎯 📄 🔔 🐦 💎 |
 | 🥈 | @neurobytex | $8,904.23 | -$1,095.77 (-11.0%) | 1 | 🎯 💎 🦊 |
 
 ---
