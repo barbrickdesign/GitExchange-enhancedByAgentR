@@ -10,7 +10,7 @@ Every repo is a ticker. Every issue is a trade. GitHub-native execution with opt
 
 🪙 **Governing Token:** `OKK` (`CFB81yp47VXeypR9VPqVdPPPtfVVTc47P4H5TzfWpump`)
 
-🟢 **Market OPEN** | Total Cap: $11.66M | 92 Stocks | 2 Traders | Last Update: 2026-12-02 10:46 UTC
+🟢 **Market OPEN** | Total Cap: $11.66M | 92 Stocks | 2 Traders | Last Update: 2026-12-02 20:58 UTC
 
 📈 **Top Gainer**: REACT +32.68% ($638.68) | 📉 **Top Loser**: SVELTE -39.98% ($239.47)
 
@@ -159,7 +159,7 @@ Pick a stock and open a trade in one click:
 
 | Rank | Trader | Portfolio Value | P&L | Trades | Achievements |
 |------|--------|-----------------|-----|--------|--------------|
-| 🥇 | @SolanaLeeky | $35,492.01 | +$25,492.01 (+254.9%) | 12 | 🎯 📄 🔔 🐦 💎 |
+| 🥇 | @SolanaLeeky | $35,510.43 | +$25,510.43 (+255.1%) | 12 | 🎯 📄 🔔 🐦 💎 |
 | 🥈 | @neurobytex | $9,423.38 | -$576.62 (-5.8%) | 1 | 🎯 💎 🦊 |
 
 ---
