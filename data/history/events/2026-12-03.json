@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "events": [
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 2.65,
+      "total_paid": 7.95,
+      "recipients": 1,
+      "commits_week": 647,
+      "timestamp": "2026-12-03T15:06:39Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "nextjs",
+      "amount_per_share": 2.2,
+      "total_paid": 11.0,
+      "recipients": 1,
+      "commits_week": 147,
+      "timestamp": "2026-12-03T15:06:39Z"
+    },
+    {
+      "type": "IPO",
+      "ticker": "xcl",
+      "full_name": "xcl-dev/xcl",
+      "initial_price": 225.27,
+      "stars_at_ipo": 9074,
+      "timestamp": "2026-12-03T15:06:39Z"
+    },
+    {
+      "type": "IPO",
+      "ticker": "portwatchvi",
+      "full_name": "4lwayz/portwatch-vi",
+      "initial_price": 164.79,
+      "stars_at_ipo": 8280,
+      "timestamp": "2026-12-03T15:06:39Z"
+    }
+  ]
+}
