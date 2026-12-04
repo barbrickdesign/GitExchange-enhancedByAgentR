@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "events": [
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 2.65,
+      "total_paid": 7.95,
+      "recipients": 1,
+      "commits_week": 647,
+      "timestamp": "2026-12-04T00:36:55Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "nextjs",
+      "amount_per_share": 2.2,
+      "total_paid": 11.0,
+      "recipients": 1,
+      "commits_week": 147,
+      "timestamp": "2026-12-04T00:36:55Z"
+    },
+    {
+      "type": "IPO",
+      "ticker": "ung220ztool",
+      "full_name": "Hut-hzf/ung220z-tool",
+      "initial_price": 161.73,
+      "stars_at_ipo": 7130,
+      "timestamp": "2026-12-04T00:36:55Z"
+    }
+  ]
+}

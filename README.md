@@ -10,7 +10,7 @@ Every repo is a ticker. Every issue is a trade. GitHub-native execution with opt
 
 🪙 **Governing Token:** `OKK` (`CFB81yp47VXeypR9VPqVdPPPtfVVTc47P4H5TzfWpump`)
 
-🟢 **Market OPEN** | Total Cap: $11.81M | 94 Stocks | 2 Traders | Last Update: 2026-12-03 15:06 UTC
+🟢 **Market OPEN** | Total Cap: $11.89M | 95 Stocks | 2 Traders | Last Update: 2026-12-04 00:36 UTC
 
 📈 **Top Gainer**: ZEROLANG +19.28% ($155.24) | 📉 **Top Loser**: MIMOCODE -30.82% ($127.11)
 
@@ -142,6 +142,7 @@ Pick a stock and open a trade in one click:
 | **IMPROVE** | shadcn/improve | $163.61 | 🔴 -3.11% | 0 | $81.8K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+improve+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+improve+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+improve+10&body=Adjust+quantity+in+the+title+then+submit) |
 | **ORCASLICERBAMBULAB** | FULU-Foundation/OrcaSlicer-bambulab | $163.50 | 🔴 -1.24% | 0 | $81.8K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+orcaslicerbambulab+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+orcaslicerbambulab+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+orcaslicerbambulab+10&body=Adjust+quantity+in+the+title+then+submit) |
 | **OPENWORKER** | andrewyng/openworker | $162.53 | 🔴 -19.75% | 0 | $81.3K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+openworker+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+openworker+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+openworker+10&body=Adjust+quantity+in+the+title+then+submit) |
+| **UNG220ZTOOL** | Hut-hzf/ung220z-tool | $161.73 | ⚪ 0.00% | 0 | $80.9K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+ung220ztool+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+ung220ztool+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+ung220ztool+10&body=Adjust+quantity+in+the+title+then+submit) |
 | **THREEUI** | MengTo/threeui | $160.75 | 🟢 +3.63% | 0 | $80.4K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+threeui+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+threeui+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+threeui+10&body=Adjust+quantity+in+the+title+then+submit) |
 | **SDKJS** | unicity-astrid/sdk-js | $159.52 | 🟢 +1.01% | 0 | $79.8K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+sdkjs+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+sdkjs+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+sdkjs+10&body=Adjust+quantity+in+the+title+then+submit) |
 | **FASTJEVCOMPACTION** | tamaratran/fast-jev-compaction | $158.77 | 🟢 +11.59% | 0 | $79.4K | [Buy](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=BUY+fastjevcompaction+10&body=Adjust+quantity+in+the+title+then+submit) [Sell](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SELL+fastjevcompaction+5&body=Adjust+quantity+in+the+title+then+submit) [Short](https://github.com/barbrickdesign/GitExchange-enhancedByAgentR/issues/new?title=SHORT+fastjevcompaction+10&body=Adjust+quantity+in+the+title+then+submit) |
@@ -161,7 +162,7 @@ Pick a stock and open a trade in one click:
 
 | Rank | Trader | Portfolio Value | P&L | Trades | Achievements |
 |------|--------|-----------------|-----|--------|--------------|
-| 🥇 | @SolanaLeeky | $35,725.10 | +$25,725.10 (+257.3%) | 12 | 🎯 📄 🔔 🐦 💎 |
+| 🥇 | @SolanaLeeky | $35,744.05 | +$25,744.05 (+257.4%) | 12 | 🎯 📄 🔔 🐦 💎 |
 | 🥈 | @neurobytex | $9,090.58 | -$909.42 (-9.1%) | 1 | 🎯 💎 🦊 |
 
 ---
