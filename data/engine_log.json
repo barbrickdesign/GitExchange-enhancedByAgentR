@@ -1,86 +1,6 @@
 {
   "runs": [
     {
-      "engine": "agentr_orchestrator",
-      "timestamp": "2026-11-26T10:55:35Z",
-      "duration_s": 974.28,
-      "details": {
-        "status": "ok",
-        "steps": [
-          {
-            "name": "self_heal_preflight",
-            "status": "ok",
-            "attempt": 1
-          },
-          {
-            "name": "price_engine",
-            "status": "ok",
-            "attempt": 1
-          },
-          {
-            "name": "event_engine",
-            "status": "ok",
-            "attempt": 1
-          },
-          {
-            "name": "render_engine",
-            "status": "ok",
-            "attempt": 1
-          },
-          {
-            "name": "self_heal_post",
-            "status": "ok",
-            "attempt": 1
-          }
-        ]
-      }
-    },
-    {
-      "engine": "price",
-      "timestamp": "2026-11-26T21:11:50Z",
-      "duration_s": 396.84,
-      "details": {
-        "stocks_updated": 90,
-        "traders_recalculated": 2,
-        "api_failures": 90
-      }
-    },
-    {
-      "engine": "self_heal",
-      "timestamp": "2026-11-26T21:13:12Z",
-      "duration_s": 0.0,
-      "details": {
-        "errors_before": 0,
-        "errors_after": 0,
-        "market_repaired": false,
-        "traders_repaired": 0,
-        "strict": false
-      }
-    },
-    {
-      "engine": "price",
-      "timestamp": "2026-11-26T21:23:28Z",
-      "duration_s": 615.41,
-      "details": {
-        "stocks_updated": 90,
-        "traders_recalculated": 2,
-        "api_failures": 90
-      }
-    },
-    {
-      "engine": "events",
-      "timestamp": "2026-11-26T21:24:14Z",
-      "duration_s": 46.34,
-      "details": {
-        "total_events": 2,
-        "dividends": 2,
-        "ipos": 0,
-        "margin_calls": 0,
-        "achievements": 0,
-        "history_rotated": 0
-      }
-    },
-    {
       "engine": "self_heal",
       "timestamp": "2026-11-26T21:24:22Z",
       "duration_s": 0.0,
@@ -1527,6 +1447,88 @@
       "engine": "agentr_orchestrator",
       "timestamp": "2026-12-04T10:38:53Z",
       "duration_s": 6276.15,
+      "details": {
+        "status": "ok",
+        "steps": [
+          {
+            "name": "self_heal_preflight",
+            "status": "ok",
+            "attempt": 1
+          },
+          {
+            "name": "price_engine",
+            "status": "ok",
+            "attempt": 1
+          },
+          {
+            "name": "event_engine",
+            "status": "ok",
+            "attempt": 1
+          },
+          {
+            "name": "render_engine",
+            "status": "ok",
+            "attempt": 1
+          },
+          {
+            "name": "self_heal_post",
+            "status": "ok",
+            "attempt": 1
+          }
+        ]
+      }
+    },
+    {
+      "engine": "self_heal",
+      "timestamp": "2026-12-04T18:51:33Z",
+      "duration_s": 0.0,
+      "details": {
+        "errors_before": 0,
+        "errors_after": 0,
+        "market_repaired": false,
+        "traders_repaired": 0,
+        "strict": false
+      }
+    },
+    {
+      "engine": "price",
+      "timestamp": "2026-12-04T19:03:31Z",
+      "duration_s": 717.82,
+      "details": {
+        "stocks_updated": 99,
+        "traders_recalculated": 2,
+        "api_failures": 99
+      }
+    },
+    {
+      "engine": "events",
+      "timestamp": "2026-12-04T19:04:31Z",
+      "duration_s": 60.25,
+      "details": {
+        "total_events": 3,
+        "dividends": 2,
+        "ipos": 1,
+        "margin_calls": 0,
+        "achievements": 0,
+        "history_rotated": 0
+      }
+    },
+    {
+      "engine": "self_heal",
+      "timestamp": "2026-12-04T19:04:38Z",
+      "duration_s": 0.0,
+      "details": {
+        "errors_before": 0,
+        "errors_after": 0,
+        "market_repaired": true,
+        "traders_repaired": 0,
+        "strict": true
+      }
+    },
+    {
+      "engine": "agentr_orchestrator",
+      "timestamp": "2026-12-04T19:04:38Z",
+      "duration_s": 784.82,
       "details": {
         "status": "ok",
         "steps": [

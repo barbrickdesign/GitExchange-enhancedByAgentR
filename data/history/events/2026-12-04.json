@@ -44,6 +44,32 @@
       "recipients": 1,
       "commits_week": 176,
       "timestamp": "2026-12-04T10:38:46Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "vscode",
+      "amount_per_share": 2.83,
+      "total_paid": 8.49,
+      "recipients": 1,
+      "commits_week": 859,
+      "timestamp": "2026-12-04T19:04:31Z"
+    },
+    {
+      "type": "DIVIDEND",
+      "ticker": "nextjs",
+      "amount_per_share": 2.47,
+      "total_paid": 12.35,
+      "recipients": 1,
+      "commits_week": 206,
+      "timestamp": "2026-12-04T19:04:31Z"
+    },
+    {
+      "type": "IPO",
+      "ticker": "forma",
+      "full_name": "wrong-nebula/forma",
+      "initial_price": 165.0,
+      "stars_at_ipo": 7365,
+      "timestamp": "2026-12-04T19:04:31Z"
     }
   ]
 }
