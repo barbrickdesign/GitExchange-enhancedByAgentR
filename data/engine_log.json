@@ -1,16 +1,6 @@
 {
   "runs": [
     {
-      "engine": "price",
-      "timestamp": "2026-11-26T07:30:53Z",
-      "duration_s": 428.0,
-      "details": {
-        "stocks_updated": 90,
-        "traders_recalculated": 2,
-        "api_failures": 90
-      }
-    },
-    {
       "engine": "events",
       "timestamp": "2026-11-26T07:42:36Z",
       "duration_s": 48.46,
@@ -1534,6 +1524,16 @@
         "margin_calls": 0,
         "achievements": 0,
         "history_rotated": 2
+      }
+    },
+    {
+      "engine": "price",
+      "timestamp": "2026-12-04T07:43:34Z",
+      "duration_s": 431.32,
+      "details": {
+        "stocks_updated": 99,
+        "traders_recalculated": 2,
+        "api_failures": 99
       }
     }
   ]
