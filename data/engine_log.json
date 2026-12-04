@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "engine": "self_heal",
-      "timestamp": "2026-11-26T21:24:22Z",
-      "duration_s": 0.0,
-      "details": {
-        "errors_before": 0,
-        "errors_after": 0,
-        "market_repaired": false,
-        "traders_repaired": 0,
-        "strict": true
-      }
-    },
-    {
       "engine": "agentr_orchestrator",
       "timestamp": "2026-11-26T21:24:22Z",
       "duration_s": 669.1,
@@ -1558,6 +1546,16 @@
             "attempt": 1
           }
         ]
+      }
+    },
+    {
+      "engine": "price",
+      "timestamp": "2026-12-04T20:35:37Z",
+      "duration_s": 427.82,
+      "details": {
+        "stocks_updated": 100,
+        "traders_recalculated": 2,
+        "api_failures": 100
       }
     }
   ]
